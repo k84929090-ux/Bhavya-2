@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavya Ice - Premium Ice Cream</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🍦 Bhavya Ice</a>
+            <ul class="nav-links">
+                <li><a href="#cone-ices">Cone Ices</a></li>
+                <li><a href="#butterscotch">Butterscotch</a></li>
+                <li><a href="#choco-bar">Choco Bar</a></li>
+                <li><a href="#mini">Mini</a></li>
+                <li><a href="#kulfi">Kulfi</a></li>
+                <li><a href="#pista">Pista</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="slider">
+            <div class="slide active">
+                <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=1200&h=450&fit=crop" alt="Ice Cream Cones">
+                <div class="slide-content">
+                    <h1>Welcome to Bhavya Ice</h1>
+                    <p>Indulge in the finest ice cream experience</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=1200&h=450&fit=crop" alt="Colorful Ice Cream">
+                <div class="slide-content">
+                    <h1>Handcrafted Flavors</h1>
+                    <p>Made fresh daily with premium ingredients</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.pexels.com/photos/1625235/pexels-photo-1625235.jpeg?auto=compress&cs=tinysrgb&w=1200&h=450&fit=crop" alt="Ice Cream Scoops">
+                <div class="slide-content">
+                    <h1>Taste the Difference</h1>
+                    <p>Your favorite frozen treats await</p>
+                </div>
+            </div>
+            <button class="slider-btn prev" onclick="changeSlide(-1)">❮</button>
+            <button class="slider-btn next" onclick="changeSlide(1)">❯</button>
+            <div class="slider-dots">
+                <span class="dot active" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-cards">
+        <div class="container">
+            <h2>Why Choose Bhavya Ice?</h2>
+            <div class="cards-grid">
+                <div class="feature-card">
+                    <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=400&h=300" alt="Fresh Ingredients">
+                    <h3>Fresh Ingredients</h3>
+                    <p>We use only the finest, locally sourced ingredients</p>
+                </div>
+                <div class="feature-card">
+                    <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=400&h=300" alt="Variety">
+                    <h3>Wide Variety</h3>
+                    <p>Over 50 unique flavors to choose from</p>
+                </div>
+                <div class="feature-card">
+                    <img src="https://images.pexels.com/photos/1625235/pexels-photo-1625235.jpeg?auto=compress&cs=tinysrgb&w=400&h=300" alt="Quality">
+                    <h3>Premium Quality</h3>
+                    <p>Handcrafted with love and care every day</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cone-ices" class="product-section">
+        <h2>Cone Ices</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Vanilla Cone">
+                <h3>Classic Vanilla Cone</h3>
+                <p>Creamy vanilla in a crispy cone</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Strawberry">
+                <h3>Strawberry Swirl</h3>
+                <p>Fresh strawberry delight</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1625235/pexels-photo-1625235.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Lemon">
+                <h3>Lemon Zest</h3>
+                <p>Tangy and refreshing</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="butterscotch" class="product-section alt">
+        <h2>Butterscotch</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/3631/summer-dessert-sweet-ice-cream.jpg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Butterscotch">
+                <h3>Classic Butterscotch</h3>
+                <p>Rich caramel with crunchy bits</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1343504/pexels-photo-1343504.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Nutty">
+                <h3>Nutty Butterscotch</h3>
+                <p>With roasted almonds</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Choco">
+                <h3>Choco Butterscotch</h3>
+                <p>Chocolate meets caramel</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="choco-bar" class="product-section">
+        <h2>Choco Bar</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/918327/pexels-photo-918327.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Chocolate Bar">
+                <h3>Dark Chocolate Bar</h3>
+                <p>Rich dark chocolate coating</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Milk Chocolate">
+                <h3>Milk Chocolate Bar</h3>
+                <p>Smooth milk chocolate</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Cookies Cream">
+                <h3>Cookies & Cream Bar</h3>
+                <p>Crunchy cookie pieces</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="mini" class="product-section alt">
+        <h2>Mini</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Mini Cups">
+                <h3>Mini Cups</h3>
+                <p>Perfect portion sizes</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Mini Bites">
+                <h3>Mini Bites</h3>
+                <p>Bite-sized happiness</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1625235/pexels-photo-1625235.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Mini Sandwiches">
+                <h3>Mini Sandwiches</h3>
+                <p>Ice cream between cookies</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="kulfi" class="product-section">
+        <h2>Kulfi</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1343504/pexels-photo-1343504.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Malai Kulfi">
+                <h3>Malai Kulfi</h3>
+                <p>Traditional creamy kulfi</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Mango Kulfi">
+                <h3>Mango Kulfi</h3>
+                <p>Tropical mango flavor</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Rose Kulfi">
+                <h3>Rose Kulfi</h3>
+                <p>Delicate rose essence</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pista" class="product-section alt">
+        <h2>Pista</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1625235/pexels-photo-1625235.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Pista">
+                <h3>Classic Pista</h3>
+                <p>Pure pistachio goodness</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1343504/pexels-photo-1343504.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Pista Badam">
+                <h3>Pista Badam</h3>
+                <p>Pistachio with almonds</p>
+            </div>
+            <div class="product-card">
+                <img src="https://images.pexels.com/photos/1362534/pexels-photo-1362534.jpeg?auto=compress&cs=tinysrgb&w=300&h=200" alt="Pista Kulfi">
+                <h3>Pista Kulfi</h3>
+                <p>Traditional pista kulfi</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Bhavya Ice. All rights reserved.</p>
+    </footer>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            if (index >= slides.length) currentSlideIndex = 0;
+            if (index < 0) currentSlideIndex = slides.length - 1;
+            
+            slides[currentSlideIndex].classList.add('active');
+            dots[currentSlideIndex].classList.add('active');
+        }
+
+        function changeSlide(direction) {
+            currentSlideIndex += direction;
+            showSlide(currentSlideIndex);
+        }
+
+        function currentSlide(index) {
+            currentSlideIndex = index;
+            showSlide(currentSlideIndex);
+        }
+
+        // Auto slide every 5 seconds
+        setInterval(() => {
+            currentSlideIndex++;
+            showSlide(currentSlideIndex);
+        }, 5000);
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+    </script>
+</body>
+</html>
